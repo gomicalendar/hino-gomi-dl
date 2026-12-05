@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-04T05:32:45+09:00",
+  "run_at": "2026-12-05T11:26:45+09:00",
   "result": "failed",
   "detail": "[NG] 配布ページを読めません: PDF リンクが 1 つも見つかりません（ページの体裁が変わった可能性）",
   "edition": null,
-  "run_url": "https://github.com/gomicalendar/hino-gomi-dl/actions/runs/47197046857"
+  "run_url": "https://github.com/gomicalendar/hino-gomi-dl/actions/runs/47467547072"
 }
