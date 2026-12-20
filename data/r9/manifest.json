@@ -1,0 +1,109 @@
+{
+  "source": {
+    "page": "https://www.city.hino.lg.jp/kurashi/gomi/kihon/1002863.html",
+    "fetched_at": "2026-12-20T23:40:13+00:00"
+  },
+  "edition": "r9",
+  "files": {
+    "r9.higashihirayama.pdf": {
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/002/863/r9higashihirayama.pdf",
+      "area": "higashihirayama",
+      "label": "令和9年(2027年)版 東平山・旭が丘・富士町",
+      "bytes": 26580226,
+      "sha256": "81a7b0b2d91be50e7ccbd85302464a5c9b130f3a60acaf68b3ed52b1a1869e02",
+      "etag": "\"1959502-6619c1f688580\"",
+      "last_modified": "Wed, 02 Dec 2026 00:57:10 GMT",
+      "downloaded_at": "2026-12-20T23:35:30+00:00"
+    },
+    "r9.hinohonmachi.pdf": {
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/002/863/r9hinohonmachi.pdf",
+      "area": "hinohonmachi",
+      "label": "令和9年(2027年)版 日野本町・日野",
+      "bytes": 25723486,
+      "sha256": "d22db3703708b8513c4e4cfa0f37af7b8f13dae2e361bcf403f9af4ac69a8c23",
+      "etag": "\"188825e-6619c08d170c0\"",
+      "last_modified": "Wed, 02 Dec 2026 00:50:51 GMT",
+      "downloaded_at": "2026-12-20T23:36:01+00:00"
+    },
+    "r9.hirayama.pdf": {
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/002/863/r9hirayama.pdf",
+      "area": "hirayama",
+      "label": "令和9年(2027年)版 平山・西平山",
+      "bytes": 26688177,
+      "sha256": "47eaeea7a2a282494af2d6be0dea252c58d189f3759f485e3b509af7cb40df26",
+      "etag": "\"1973ab1-6619c1b4baa40\"",
+      "last_modified": "Wed, 02 Dec 2026 00:56:01 GMT",
+      "downloaded_at": "2026-12-20T23:36:34+00:00"
+    },
+    "r9.kamida.pdf": {
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/002/863/r9kamida.pdf",
+      "area": "kamida",
+      "label": "令和9年(2027年)版 上田・宮・万願寺・石田・新井",
+      "bytes": 25767245,
+      "sha256": "0e71d32f5d4177ce11c7aa69520b5524d4b83cf4588d6bd46ef0005f209fb22d",
+      "etag": "\"1892d4d-6619c0d1c12c0\"",
+      "last_modified": "Wed, 02 Dec 2026 00:52:03 GMT",
+      "downloaded_at": "2026-12-20T23:37:05+00:00"
+    },
+    "r9.minamidaira.pdf": {
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/002/863/r9minamidaira.pdf",
+      "area": "minamidaira",
+      "label": "令和9年(2027年)版 南平",
+      "bytes": 26878633,
+      "sha256": "d4aa129ef33af35ab4af8267955a70ee953fe39b9553baf5978411496bc2b416",
+      "etag": "\"19a22a9-6619c15468700\"",
+      "last_modified": "Wed, 02 Dec 2026 00:54:20 GMT",
+      "downloaded_at": "2026-12-20T23:37:38+00:00"
+    },
+    "r9.mogusa.pdf": {
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/002/863/r9mogusa.pdf",
+      "area": "mogusa",
+      "label": "令和9年(2027年)版 百草・程久保",
+      "bytes": 26673883,
+      "sha256": "8cc4fd687508ac09da181b35dd5793a348e4063ecc44d807fcda3e513b08e527",
+      "etag": "\"19702db-6619c18417780\"",
+      "last_modified": "Wed, 02 Dec 2026 00:55:10 GMT",
+      "downloaded_at": "2026-12-20T23:38:09+00:00"
+    },
+    "r9.ochikawa.pdf": {
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/002/863/r9ochikawa.pdf",
+      "area": "ochikawa",
+      "label": "令和9年(2027年)版 落川・三沢・高幡",
+      "bytes": 25654229,
+      "sha256": "4076d1f4c7efca5adf9ad87d5afd0195c5a206282e7f77d6fab7c081121e063a",
+      "etag": "\"18773d5-6619c10af99c0\"",
+      "last_modified": "Wed, 02 Dec 2026 00:53:03 GMT",
+      "downloaded_at": "2026-12-20T23:38:40+00:00"
+    },
+    "r9.osakaue.pdf": {
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/002/863/r9osakaue.pdf",
+      "area": "osakaue",
+      "label": "令和9年(2027年)版 大坂上・日野台・新町・栄町",
+      "bytes": 25438660,
+      "sha256": "dc52365353b1fd9f4b7da7b9ea5198f9c4c93f8316f23c9e0f3475457cc597ef",
+      "etag": "\"18429c4-6619bff8511c0\"",
+      "last_modified": "Wed, 02 Dec 2026 00:48:15 GMT",
+      "downloaded_at": "2026-12-20T23:39:11+00:00"
+    },
+    "r9.tamadaira.pdf": {
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/002/863/r9tamadaira.pdf",
+      "area": "tamadaira",
+      "label": "令和9年(2027年)版 多摩平",
+      "bytes": 25970447,
+      "sha256": "2db47a8125f88e8814b909cda0bdb48e62a4c9426312a8f4eb9ada61d252d867",
+      "etag": "\"18c470f-6619bda815c80\"",
+      "last_modified": "Wed, 02 Dec 2026 00:37:54 GMT",
+      "downloaded_at": "2026-12-20T23:39:42+00:00"
+    },
+    "r9.toyoda.pdf": {
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/002/863/r9toyoda.pdf",
+      "area": "toyoda",
+      "label": "令和9年(2027年)版 豊田・東豊田・川辺堀之内・神明",
+      "bytes": 25763697,
+      "sha256": "11c6a4db08007d45ed32ae4f587a701ce54d401935c36b277df2afe1c6b5b42f",
+      "etag": "\"1891f71-6619c04961100\"",
+      "last_modified": "Wed, 02 Dec 2026 00:49:40 GMT",
+      "downloaded_at": "2026-12-20T23:40:13+00:00"
+    }
+  }
+}
