@@ -8,7 +8,8 @@
       python ../hino-gomi-py/hino_gomi.py data/r8 -o out
 
 配布ページの HTML から PDF リンクを見つけて取得する。ファイル名や年度の接頭辞は
-決め打ちしない（令和8年 = r8.*、翌年 r9.* になっても無改修）。複数年度のリンクが
+決め打ちしない（令和8年 = r8.*、翌年 r9.* になっても無改修）。配布元の名前が
+r9toyoda.pdf のようにドット無しでも、保存名は r9.toyoda.pdf にそろえる。複数年度のリンクが
 同時に並んでいる場合は最も新しい年度だけを取り、年度ごとのフォルダに分けて置く。
 
 1 ファイル約 26MB × 10 地区あるため、無駄な再取得と取り直しを避ける:
@@ -47,10 +48,13 @@ PAGE_URL = "https://www.city.hino.lg.jp/kurashi/gomi/kihon/1002863.html"
 USER_AGENT = "hino-gomi-dl/1.0 (Python urllib)"
 MANIFEST_NAME = "manifest.json"
 
-# 配布ファイル名は「<元号><年>.<地区>.pdf」。r8 = 令和8年。
+# 配布ファイル名は「<元号><年>.<地区>.pdf」（r8.toyoda.pdf）か、
+# 区切りのドットが無い「<元号><年><地区>.pdf」（r9toyoda.pdf。令和9年版から）。r8 = 令和8年。
 # 元号の字数は決め打ちしない（r9 / a10 / bb11 / cx12 いずれも拾う）。
 # 数字だけの命名（2026.toyoda.pdf）にも備えて、元号部分は 0 文字でも通す。
-PDF_NAME_RE = re.compile(r"([a-z]*)(\d+)\.([0-9a-z_]+)\.pdf", re.IGNORECASE)
+# ドットが無いときは地区が英字で始まる場合だけ通す。r2026.pdf を「年度 r202・地区 6」と
+# 読み違えないため。
+PDF_NAME_RE = re.compile(r"([a-z]*)(\d+)(?:\.|(?=[a-z_]))([0-9a-z_]+)\.pdf", re.IGNORECASE)
 
 # 全地区共通ページ。カレンダー表ではないので hino-gomi-py の入力には含めない。
 COMMON_AREA = "common"
@@ -112,7 +116,7 @@ class LinkCollector(HTMLParser):
 @dataclass(frozen=True)
 class Target:
     url: str
-    name: str                               # r8.toyoda.pdf
+    name: str                               # 保存名 r8.toyoda.pdf（配布元の名前とは限らない）
     era: str                                # r（令和）。数字だけの命名なら空
     number: int                             # 8
     area: str                               # toyoda
@@ -143,12 +147,16 @@ def find_targets(page_url: str, html: str,
         url = urllib.parse.urljoin(page_url, href)
         parts = urllib.parse.urlsplit(url)._replace(query="", fragment="")
         url = urllib.parse.urlunsplit(parts)
-        name = urllib.parse.unquote(parts.path.rsplit("/", 1)[-1]).lower()
-        matched = PDF_NAME_RE.fullmatch(name)
+        source_name = urllib.parse.unquote(parts.path.rsplit("/", 1)[-1]).lower()
+        matched = PDF_NAME_RE.fullmatch(source_name)
         if not matched:
             continue
-        target = Target(url, name, matched.group(1).lower(),
-                        int(matched.group(2)), matched.group(3), label)
+        era, number, area = matched.group(1).lower(), int(matched.group(2)), matched.group(3)
+        # 保存名は配布元の綴りによらず「<年度>.<地区>.pdf」にそろえる。
+        # hino-gomi-py は最後のドット以降を地区 ID にするので、r9toyoda.pdf のままだと
+        # 地区 ID が r9toyoda になってしまう
+        name = f"{era}{number}.{area}.pdf"
+        target = Target(url, name, era, number, area, label)
         # 同じ PDF が複数箇所からリンクされていても 1 回だけ落とす
         found.setdefault(name, target)
 
