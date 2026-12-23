@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-22T11:09:17+09:00",
+  "run_at": "2026-12-23T09:29:40+09:00",
   "result": "ok",
   "detail": "取得済み 10 / 失敗 0 -> data/r9",
   "edition": "r9",
-  "run_url": "https://github.com/gomicalendar/hino-gomi-dl/actions/runs/50951182744"
+  "run_url": "https://github.com/gomicalendar/hino-gomi-dl/actions/runs/51208628379"
 }
